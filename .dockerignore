@@ -1,0 +1,23 @@
+# Virtual env and VCS — never needed in the image
+.venv/
+.git/
+.gitignore
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local secrets and user data
+.env
+colorimetry/static/uploaded_images/
+
+# Docs build output
+site/
+
+# Database dump archives (restored separately into Mongo)
+*.gz
+
+# Docker files themselves
+Dockerfile
+.dockerignore
+docker-compose.yml

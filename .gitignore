@@ -8,3 +8,4 @@ site/
 
 __pycache__/
 *.pyc
+colorimetry_db_backup_*.gz
